@@ -1,6 +1,6 @@
 {
   "DatabaseVersion": 3,
-  "LastUpdatedUtc": "2026-11-23T12:58:52Z",
+  "LastUpdatedUtc": "2026-11-30T13:53:18Z",
   "StationCount": 300,
   "DownloadUrl": "https://raw.githubusercontent.com/SiDi-man/drockradio-database/main/data/stations.json",
   "Sha256": "e470b2481651a467b551c7404fd941582c8d51fe4ca0ebf062f279dd2dc7d463"

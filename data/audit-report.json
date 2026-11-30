@@ -1,7 +1,7 @@
 {
-  "GeneratedUtc": "2026-11-23T12:58:52Z",
+  "GeneratedUtc": "2026-11-30T13:53:18Z",
   "StationCount": 300,
-  "Changed": true,
+  "Changed": false,
   "Results": [
     {
       "Id": "DRR-0001",
@@ -348,8 +348,8 @@
     {
       "Id": "DRR-0058",
       "Name": "United FM Radio Rock Metal",
-      "online": true,
-      "consecutive_failures": 0
+      "online": false,
+      "consecutive_failures": 1
     },
     {
       "Id": "DRR-0059",
@@ -936,8 +936,8 @@
     {
       "Id": "DRR-0156",
       "Name": "Megarock Radio – All Request Rock",
-      "online": true,
-      "consecutive_failures": 0
+      "online": false,
+      "consecutive_failures": 1
     },
     {
       "Id": "DRR-0157",
@@ -1176,9 +1176,8 @@
     {
       "Id": "DRR-0196",
       "Name": "Freshrock Internet Radio Station",
-      "online": false,
-      "consecutive_failures": 5,
-      "verified_candidates": []
+      "online": true,
+      "consecutive_failures": 0
     },
     {
       "Id": "DRR-0197",
@@ -1190,7 +1189,7 @@
       "Id": "DRR-0198",
       "Name": "Insane Realm Radio II",
       "online": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "verified_candidates": []
     },
     {
@@ -1677,7 +1676,7 @@
       "Id": "DRR-0279",
       "Name": "Radio ATD",
       "online": false,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "verified_candidates": []
     },
     {
@@ -1708,44 +1707,20 @@
       "Id": "DRR-0284",
       "Name": "Hard Rock Station",
       "online": false,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "verified_candidates": []
     },
     {
       "Id": "DRR-0285",
       "Name": "Sonora Classic Rock (Hard & Metal)",
-      "online": false,
-      "consecutive_failures": 5,
-      "verified_candidates": [
-        {
-          "score": 1.35,
-          "name": "Sonora Classic Rock (Hard & Metal)",
-          "stream": "http://s18.myradiostream.com:6664/;",
-          "homepage": "https://www.sonoraclassicrock.com/",
-          "country": "Mexico",
-          "bitrate": 192,
-          "codec": "MP3"
-        },
-        {
-          "score": 1.35,
-          "name": "Sonora Classic Rock (Hard & Metal)",
-          "stream": "http://s25.myradiostream.com:5764/;",
-          "homepage": "https://www.sonoraclassicrock.com/",
-          "country": "Mexico",
-          "bitrate": 192,
-          "codec": "MP3"
-        }
-      ],
-      "applied_replacement": {
-        "old": "http://46.105.122.141:6664/;",
-        "new": "http://s18.myradiostream.com:6664/;"
-      }
+      "online": true,
+      "consecutive_failures": 0
     },
     {
       "Id": "DRR-0286",
       "Name": "Monsters of Rock",
       "online": false,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "verified_candidates": []
     },
     {
