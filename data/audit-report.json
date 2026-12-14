@@ -1,5 +1,5 @@
 {
-  "GeneratedUtc": "2026-12-07T13:39:56Z",
+  "GeneratedUtc": "2026-12-14T19:30:45Z",
   "StationCount": 300,
   "Changed": false,
   "Results": [
@@ -349,7 +349,7 @@
       "Id": "DRR-0058",
       "Name": "United FM Radio Rock Metal",
       "online": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "verified_candidates": []
     },
     {
@@ -1190,7 +1190,7 @@
       "Id": "DRR-0198",
       "Name": "Insane Realm Radio II",
       "online": false,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "verified_candidates": []
     },
     {
@@ -1269,7 +1269,18 @@
       "Id": "DRR-0211",
       "Name": "GDS.FM",
       "online": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 2,
+      "verified_candidates": [
+        {
+          "score": 1.1,
+          "name": "GDS.FM",
+          "stream": "https://live.gds.fm/main.mp3",
+          "homepage": "https://gds.fm/",
+          "country": "Switzerland",
+          "bitrate": 320,
+          "codec": "MP3"
+        }
+      ]
     },
     {
       "Id": "DRR-0212",
@@ -1677,7 +1688,7 @@
       "Id": "DRR-0279",
       "Name": "Radio ATD",
       "online": false,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "verified_candidates": []
     },
     {
@@ -1708,7 +1719,7 @@
       "Id": "DRR-0284",
       "Name": "Hard Rock Station",
       "online": false,
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "verified_candidates": []
     },
     {
@@ -1721,7 +1732,7 @@
       "Id": "DRR-0286",
       "Name": "Monsters of Rock",
       "online": false,
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "verified_candidates": []
     },
     {
